@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------------------
+# TT Smart Choice — configuration Apache (hébergement mutualisé type XAMPP)
+# ---------------------------------------------------------------------------
+
+# Fichiers de configuration sensibles : jamais servis au navigateur.
+<FilesMatch "^\.env">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(composer\.(json|lock)|package(-lock)?\.json)$">
+    Require all denied
+</FilesMatch>
+
+# Journaux et fichiers temporaires.
+<FilesMatch "\.(log|md|sql|ini|lock)$">
+    Require all denied
+</FilesMatch>
+
+# En-têtes de sécurité.
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "same-origin"
+    Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# Compression des ressources textuelles.
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript application/json image/svg+xml
+</IfModule>
+
+# Page d'accueil par défaut.
+DirectoryIndex index.php index.html
