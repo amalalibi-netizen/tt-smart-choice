@@ -1,0 +1,28 @@
+{
+    "name": "ttsmartchoice/app",
+    "description": "TT Smart Choice - comparateur et moteur de recommandation d'offres Internet (demonstration)",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "ext-json": "*",
+        "ext-pdo": "*",
+        "ext-mbstring": "*"
+    },
+    "scripts": {
+        "test": "php tests/run.php",
+        "test:unit": "php tests/unit.php",
+        "test:js": "node tests/js.test.js",
+        "test:http": "php tests/http.php",
+        "db:init": "php database/init.php",
+        "serve": "php -S 127.0.0.1:8080 -t ."
+    },
+    "scripts-descriptions": {
+        "test": "Lance la suite complete : lint PHP, lint JS, tests unitaires PHP, tests unitaires JS et tests d'integration HTTP.",
+        "test:unit": "Tests unitaires PHP (moteur de recommandation, validation du contact, depot des offres).",
+        "test:js": "Tests unitaires JavaScript (validation du questionnaire, selection du comparateur).",
+        "test:http": "Tests d'integration HTTP (necessite un serveur demarre sur http://127.0.0.1:8080).",
+        "db:init": "Cree la base, applique le schema et insere le jeu de demonstration.",
+        "serve": "Demarre le serveur de developpement PHP sur le port 8080."
+    }
+}
