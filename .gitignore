@@ -1,0 +1,20 @@
+# Environnement / secrets
+.env
+
+# Stockage runtime (contacts JSONL, logs, rate-limit)
+storage/*
+!storage/.gitkeep
+!storage/logs/.gitkeep
+storage-test/
+storage-test-server.log
+
+# Dependances
+/vendor/
+
+# Editeurs / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
