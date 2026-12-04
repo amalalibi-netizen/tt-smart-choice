@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" role="img" aria-label="TT Smart Choice — le bon choix d'Internet">
+    <rect x="0" y="8" width="40" height="40" rx="11" fill="#00539b"/>
+    <path d="M10 26a13 13 0 0 1 20 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M15 31a8 8 0 0 1 10 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="20" cy="34.5" r="2.4" fill="#ffc72c"/>
+    <text x="52" y="26" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="700" fill="#10243e">TT Smart Choice</text>
+    <text x="52" y="43" font-family="Segoe UI, system-ui, sans-serif" font-size="10" letter-spacing="1.6" fill="#64778c">LE BON CHOIX D'INTERNET</text>
+</svg>
